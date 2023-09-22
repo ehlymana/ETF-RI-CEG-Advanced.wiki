@@ -7,3 +7,7 @@ The wiki is composed of the following pages:
 3. Generating test suites
 
 Every page contains simple tutorial examples which are used for demonstrating the usage of the software tool.
+
+The software tool is open-source and it was developed for helping domain experts, university students and all enthusiastic individuals who might have benefits from using this tool.
+
+You can report all bugs and issues to the following email address: [ekrupalija1@etf.unsa.ba](mailto:ekrupalija1@etf.unsa.ba), as well as propose possible enhancements and new features which can be useful in the future.
