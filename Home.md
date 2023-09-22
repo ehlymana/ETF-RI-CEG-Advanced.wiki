@@ -3,8 +3,8 @@ Welcome to the **ETF-RI-CEG-Advanced** wiki! This page is meant to help you get 
 The wiki is composed of the following pages:
 
 1. [How to install and get started](https://github.com/ehlymana/ETF-RI-CEG-Advanced/wiki/How-to-install-and-get-started)
-2. Creating cause-effect graph specifications
-3. Generating test suites
+2. [Creating cause‐effect graph specifications](https://github.com/ehlymana/ETF-RI-CEG-Advanced/wiki/Creating-cause‐effect-graph-specifications)
+3. [Generating black-box testing suites](https://github.com/ehlymana/ETF-RI-CEG-Advanced/wiki/Generating-black‐box-testing-suites)
 
 Every page contains simple tutorial examples which are used for demonstrating the usage of the software tool.
 
