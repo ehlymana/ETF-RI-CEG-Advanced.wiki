@@ -1,6 +1,6 @@
-# Cause-effect graph elements
+Cause-effect graphs (CEGs) are a popular way of describing system requirements using a set of nodes, logical relations and dependency constraints. The purpose of cause-effect graphing is to enable the usage of a variety of algorithms for converting the cause-effect graph specifications created by the user into test case tables which contain test suites. These test suites describe the full sets of system inputs and outputs for black-box testing the system, without the knowledge of its internal implementation. All cause-effect graph elements will be described in detail in the following sections.
 
-## Graph nodes
+# Cause-effect graph nodes
 
 Cause-effect graph nodes represent events that describe system requirements. There are three types of nodes - causes (colored in pink), effects (colored in green), and intermediates (colored in blue). Causes are used to describe input parameters of the systems, effects are used to describe outputs of the system, whereas intermediates are used to capture results of relations which are needed as inputs for other relations. All values of nodes must be binary (0 - not activated/false, 1 - activated/true), therefore system requirements must be elicited in a way that allows for such interpretation of graph node values.
 
@@ -18,7 +18,7 @@ The identified nodes are shown on the image below and they will be used in the n
 
 // image CEG_nodes.png
 
-## Logical relations
+# Logical relations
 
 Logical relations are cause-effect graph elements which are used to describe how the activation of system inputs affects the activation of system outputs. For this purpose, six different relations can be used. All information about logical relations, including their truth tables, are shown in the table below. Two relations (DIR and NOT) are unary, meaning they contain only a single cause node. Other four relations (AND, OR, NAND, and NOR) are *n*-ary, meaning they contain *n* cause nodes (n ≥ 2). All logical relations contain only a single effect node.
 
@@ -210,7 +210,7 @@ The final cause-effect graph specification for the defined system requirements i
 
 // image CEG_logical_relations.png
 
-## Dependency constraints
+# Dependency constraints
 
 Dependency constraints are cause-effect graph elements which are used to describe which combinations of node values are forbidden in the system. These combinations of values can never be found at the input/output of the system, so they need to be considered as infeasible and not included into the test suite. For this purpose, five different constraints can be used. All information about dependency constraints, including their truth tables, are shown in the table below. Four constraints (EXC, INC, EXC Δ INC, and REQ) are applied to causes, whereas the fifth constraints (MSK) is applied to effects. Three constraints (EXC, INC, and EXC Δ INC) are *n*-ary, meaning they are applied on *n* nodes (n ≥ 2). Other two constraints (REQ and MSK) are binary, meaning they are applied on exactly two nodes.
 
