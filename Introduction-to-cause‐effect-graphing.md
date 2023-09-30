@@ -16,7 +16,7 @@ In this example, the following system nodes can be immediately identified:
 
 The identified nodes are shown on the image below and they will be used in the next subsections for describing the entire CEG specification process. For now, system intermediates will not be introduced, as they are usually identified during the creation of logical relations and dependency constraints.
 
-// image CEG_nodes.png
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/CEG_nodes.png?raw=true)
 
 # Logical relations
 
@@ -208,7 +208,7 @@ The relationship between C1, C2 and E1 in this case can be captured by using the
 
 The final cause-effect graph specification for the defined system requirements is shown in the image below.
 
-// image CEG_logical_relations.png
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/CEG_logical_relations.png?raw=true)
 
 # Dependency constraints
 
@@ -442,4 +442,4 @@ The resulting feasibility of test cases is shown in the table below.
 
 The cause-effect graph specification containing the previously defined dependency constraints is shown in the image below.
 
-// image CEG_dependency_constraints.png
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/CEG_dependency_constraints.png?raw=true)
