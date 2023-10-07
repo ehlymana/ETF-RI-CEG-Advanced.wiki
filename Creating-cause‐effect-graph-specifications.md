@@ -43,3 +43,18 @@ Any exported CEG specification can be imported at any moment, by using the impor
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/import.gif?raw=true)
 
 # Feasibility Analysis Module
+
+In order to enhance the cause-effect graph specification process, a feasibility analysis module is included in the tool. It is intended to help users identify logical relations and dependency constraints which might contain errors. It is based on a machine learning model which was pre-trained by using ML.NET. This feature is inspired by [our previous work on CEG feasibility prediction](https://github.com/ehlymana/CEGSet).
+
+To check the feasibility of all logical relations and dependency constraints defined in the desired cause-effect graph, the user needs to click on the **Feasibility check** button on the bottom left side of the screen. Afterwards, a new window will be opened, containing the results of the feasibility analysis module. The window also contains a warning that all infeasible relations need to be fixed if the user wants to be able to use other modules of the system (mainly the black-box testing feature).
+
+In the example below, the user defined two logical relations incorrectly:
+
+1. NOT({C1, I1}, E2) - using two cause nodes for a unary logical relation
+2. OR({I1}, E1) - using a single cause node for an n-ary logical relation (where n >= 2)
+
+These logical relations were marked as infeasible by the feasibility analysis module (the red color is used to improve visibility of such relations).
+
+After fixing the logical relations by using the appropriate number of nodes as causes, the feasibility module was accessed again, marking all relations as feasible.
+
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/feasibility.gif?raw=true)
