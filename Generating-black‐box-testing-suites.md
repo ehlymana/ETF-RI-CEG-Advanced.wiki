@@ -186,19 +186,15 @@ In the first step of the algorithm, all dependency constraints defined on cause 
   <tr>
     <th></th>
     <th>T1</th>
-    <th>T2</th>
     <th>T3</th>
     <th>T4</th>
     <th>T5</th>
-    <th>T6</th>
     <th>T7</th>
     <th>T8</th>
     <th>T9</th>
-    <th>T10</th>
     <th>T11</th>
     <th>T12</th>
     <th>T13</th>
-    <th>T14</th>
     <th>T15</th>
     <th>T16</th>
   </tr>
@@ -212,10 +208,6 @@ In the first step of the algorithm, all dependency constraints defined on cause 
     <td>0</td>
     <td>0</td>
     <td>0</td>
-    <td>0</td>
-    <td>0</td>
-    <td>1</td>
-    <td>1</td>
     <td>1</td>
     <td>1</td>
     <td>1</td>
@@ -228,16 +220,12 @@ In the first step of the algorithm, all dependency constraints defined on cause 
     <td>0</td>
     <td>0</td>
     <td>0</td>
-    <td>0</td>
-    <td>1</td>
     <td>1</td>
     <td>1</td>
     <td>1</td>
     <td>0</td>
     <td>0</td>
     <td>0</td>
-    <td>0</td>
-    <td>1</td>
     <td>1</td>
     <td>1</td>
     <td>1</td>
@@ -245,18 +233,14 @@ In the first step of the algorithm, all dependency constraints defined on cause 
   <tr>
     <td>C3</td>
     <td>0</td>
+    <td>1</td>
+    <td>1</td>
     <td>0</td>
     <td>1</td>
     <td>1</td>
     <td>0</td>
-    <td>0</td>
     <td>1</td>
     <td>1</td>
-    <td>0</td>
-    <td>0</td>
-    <td>1</td>
-    <td>1</td>
-    <td>0</td>
     <td>0</td>
     <td>1</td>
     <td>1</td>
@@ -264,28 +248,20 @@ In the first step of the algorithm, all dependency constraints defined on cause 
   <tr>
     <td>C4</td>
     <td>0</td>
-    <td>1</td>
     <td>0</td>
     <td>1</td>
     <td>0</td>
-    <td>1</td>
     <td>0</td>
     <td>1</td>
     <td>0</td>
-    <td>1</td>
     <td>0</td>
     <td>1</td>
     <td>0</td>
-    <td>1</td>
     <td>0</td>
     <td>1</td>
   </tr>
   <tr>
     <td>E1</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
     <td>?</td>
     <td>?</td>
     <td>?</td>
@@ -313,17 +289,9 @@ In the first step of the algorithm, all dependency constraints defined on cause 
     <td>?</td>
     <td>?</td>
     <td>?</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
   </tr>
   <tr>
     <td>E3</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
     <td>?</td>
     <td>?</td>
     <td>?</td>
