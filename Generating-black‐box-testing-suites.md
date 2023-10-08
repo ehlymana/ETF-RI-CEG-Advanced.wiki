@@ -576,3 +576,9 @@ Optionally, the **Export test cases** feature can be used by checking the check-
 ...
 
 ## Optimized minimization
+
+...
+
+# Metrics module
+
+...
