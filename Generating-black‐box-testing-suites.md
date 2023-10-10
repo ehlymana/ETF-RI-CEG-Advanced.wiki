@@ -569,7 +569,7 @@ The new UI shows the following information:
 
 In order to show test cases which contain no active effects, the user needs to select the **Test cases without active effects** option available at the left side of the UI. As a result, all test cases without active cases will be colored in red, as shown on the image below.
 
-// tests_no_active_effects.png
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/tests_no_active_effects.png?raw=true)
 
 Optionally, the **Export test cases** feature can be used by checking the check-box below the button for creating the test case table, which will allow the user to choose the desired folder for saving the test case suite in the *testCases.txt* file. An example TXT file containing the previously described test suite is shown below.
 
@@ -581,11 +581,11 @@ The software tool enables the usage of [our previously proposed](https://ieeexpl
 
 In the previous example, no test case from the feasible test suite contains the activation of effect E1, therefore all test cases are added to the minimized subset. The minimized test case subset is colored in green after selecting the **Minimum test cases (basic)** option available at the left side of the UI, as shown in the image below.
 
-// basic_minimization_1.png
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/basic_minimization_1.png?raw=true)
 
 However, if the user were to delete the MSK dependency constraints which disable the simultaneous activation of E1 and E3, the basic minimization algorithm would select only a single test case into the minimized subset, as shown in the image below.
 
-// basic_minimization_2.png
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/basic_optimization_2.png?raw=true)
 
 ## Optimized minimization
 
@@ -593,12 +593,22 @@ Similarly to the previously explained basic minimization, the software tool enab
 
 In the previous example, the optimized minimization algorithm does not result in all test cases being part of the minimized subset, because the strength of test cases which contain only activations of effects which were already captured by the subset (i.e. E2 and E3) drops to zero after selecting the first test case. After the **Minimum test cases (optimized)** option is selected at the left side of the UI, the resulting test case subset consisting of a single test case capturing both effect captivations is marked in green, as shown on the image below.
 
-// optimized_minimization.png
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/optimized_minimization.png?raw=true)
 
 # Metrics module
 
 After determining the feasible test suite and two minimized test case subsets (by using the basic and optimized minimization algorithms), the user can use the metrics module to access information about the Effect Coverage (EC) and Test Effect Coverage (TEC) software quality metrics values.
 
-$EC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1\: in\: t}{n_{effects}} \cdot 100\%$
+The Effect Coverage metric describes the percentage of effect nodes activated by the given test suite. For example, if the system contains five effect nodes, and the test suite contains activations of two effect values, the EC value is equal to 40%.
 
-$TEC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1 in t}{n_{tests}}$
+$EC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1 \in t}{n_{effects}} \cdot 100\%$
+
+The Test Effect Coverage metric takes into account the number of tests contained in the test suite, so that instead of dividing the number of different effect activations by the number of effect nodes, the value is divided by the size of the test suite. The values of this metric can be larger than 1 (when the number of activations is larger than the number of tests, e.g. five activations in the subset containing only a single test case), which is why it is not expressed percentually.
+
+$TEC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1 \in t}{n_{tests}}$
+
+In the previous example, the number of effect nodes of the system is 3 ($n_{effects} = 3$). The sizes of different test suites are as follows: $n_{forward} = 9$, $n_{basic} = 9$, $n_{opt} = 1$. All test suites contain only two effect activations (because E1 = 0 in all test cases), which results in all test suites having the same effect coverage metric: $EC = \frac{2}{3} \cdot 100\% = 66.67\%$. The forward-propagation and basic optimization algorithm contain the same number of tests, resulting in test effect coverage values of $TEC = \frac{2}{9} = 0.22$. The optimized minimization contains only a single test case, resulting in test effect coverage value of $TEC = \frac{2}{1} = 2$.
+
+In order to show the previously explained software quality metric values, the user needs to click on the **Metrics calculator** button on the bottom left side of the UI, as shown below.
+
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/metrics_module.gif?raw=true)
