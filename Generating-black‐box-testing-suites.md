@@ -601,13 +601,13 @@ After determining the feasible test suite and two minimized test case subsets (b
 
 The Effect Coverage metric describes the percentage of effect nodes activated by the given test suite. For example, if the system contains five effect nodes, and the test suite contains activations of two effect values, the EC value is equal to 40%.
 
-$EC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1 \in t}{n_{effects}} \cdot 100 %$
+$EC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1 \in t}{n_{effects}} \cdot 100\\%$
 
 The Test Effect Coverage metric takes into account the number of tests contained in the test suite, so that instead of dividing the number of different effect activations by the number of effect nodes, the value is divided by the size of the test suite. The values of this metric can be larger than 1 (when the number of activations is larger than the number of tests, e.g. five activations in the subset containing only a single test case), which is why it is not expressed percentually.
 
 $TEC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1 \in t}{n_{tests}}$
 
-In the previous example, the number of effect nodes of the system is 3 ($n_{effects} = 3$). The sizes of different test suites are as follows: $n_{forward} = 9$, $n_{basic} = 9$, $n_{opt} = 1$. All test suites contain only two effect activations (because E1 = 0 in all test cases), which results in all test suites having the same effect coverage metric: $EC = \frac{2}{3} \cdot 100 \percent = 66.67\%$. The forward-propagation and basic optimization algorithm contain the same number of tests, resulting in test effect coverage values of $TEC = \frac{2}{9} = 0.22$. The optimized minimization contains only a single test case, resulting in test effect coverage value of $TEC = \frac{2}{1} = 2$.
+In the previous example, the number of effect nodes of the system is 3 ($n_{effects} = 3$). The sizes of different test suites are as follows: $n_{forward} = 9$, $n_{basic} = 9$, $n_{opt} = 1$. All test suites contain only two effect activations (because E1 = 0 in all test cases), which results in all test suites having the same effect coverage metric: $EC = \frac{2}{3} \cdot 100\\% = 66.67\\%$. The forward-propagation and basic optimization algorithm contain the same number of tests, resulting in test effect coverage values of $TEC = \frac{2}{9} = 0.22$. The optimized minimization contains only a single test case, resulting in test effect coverage value of $TEC = \frac{2}{1} = 2$.
 
 In order to show the previously explained software quality metric values, the user needs to click on the **Metrics calculator** button on the bottom left side of the UI, as shown below.
 
