@@ -601,6 +601,6 @@ After determining the feasible test suite and two minimized test case subsets (b
 
 $`\frac{1}{2}`$
 
-$EC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1~in~t}{n_{effects}} \cdot 100\%$
+$EC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1 in t}{n_{effects}} \cdot 100\%$
 
-$TEC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1~in~t}{n_{tests}}$
+$TEC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1 in t}{n_{tests}}$
