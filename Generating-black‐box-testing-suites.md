@@ -601,7 +601,7 @@ After determining the feasible test suite and two minimized test case subsets (b
 
 The Effect Coverage metric describes the percentage of effect nodes activated by the given test suite. For example, if the system contains five effect nodes, and the test suite contains activations of two effect values, the EC value is equal to 40%.
 
-$EC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1 \in t}{n_{effects}} \cdot 100 \%$
+$EC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1 \in t}{n_{effects}} \cdot 100 %$
 
 The Test Effect Coverage metric takes into account the number of tests contained in the test suite, so that instead of dividing the number of different effect activations by the number of effect nodes, the value is divided by the size of the test suite. The values of this metric can be larger than 1 (when the number of activations is larger than the number of tests, e.g. five activations in the subset containing only a single test case), which is why it is not expressed percentually.
 
