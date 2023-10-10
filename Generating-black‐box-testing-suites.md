@@ -567,18 +567,38 @@ The new UI shows the following information:
 * **Test cases without active effects**, describing the number of test cases from the test suite which do not contain a single effect node with the value of 1 (e.g. E1 = E2 = E3 = 0).
 * **Time spent on table generation**, describing the time (in milliseconds) required to obtain the feasible test suite by using the forward-propagation approach.
 
+In order to show test cases which contain no active effects, the user needs to select the **Test cases without active effects** option available at the left side of the UI. As a result, all test cases without active cases will be colored in red, as shown on the image below.
+
+// tests_no_active_effects.png
+
 Optionally, the **Export test cases** feature can be used by checking the check-box below the button for creating the test case table, which will allow the user to choose the desired folder for saving the test case suite in the *testCases.txt* file. An example TXT file containing the previously described test suite is shown below.
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/test_cases.png?raw=true)
 
 ## Basic minimization
 
-...
+The software tool enables the usage of [our previously proposed](https://ieeexplore.ieee.org/document/9964211) test suite minimization algorithm. This algorithm sorts all test cases by the number of active effects, and then iteratively adds new test cases to the minimized subset until all effect activations are achieved at least once.
+
+In the previous example, no test case from the feasible test suite contains the activation of effect E1, therefore all test cases are added to the minimized subset. The minimized test case subset is colored in green after selecting the **Minimum test cases (basic)** option available at the left side of the UI, as shown in the image below.
+
+// basic_minimization_1.png
+
+However, if the user were to delete the MSK dependency constraints which disable the simultaneous activation of E1 and E3, the basic minimization algorithm would select only a single test case into the minimized subset, as shown in the image below.
+
+// basic_minimization_2.png
 
 ## Optimized minimization
 
-...
+Similarly to the previously explained basic minimization, the software tool enables the usage of [our proposed optimization of the basic minimization algorithm](https://ieeexplore.ieee.org/document/10094154). The optimization consists of using different test case strengths as sorting criteria after selecting a new test case into the subset.
+
+In the previous example, the optimized minimization algorithm does not result in all test cases being part of the minimized subset, because the strength of test cases which contain only activations of effects which were already captured by the subset (i.e. E2 and E3) drops to zero after selecting the first test case. After the **Minimum test cases (optimized)** option is selected at the left side of the UI, the resulting test case subset consisting of a single test case capturing both effect captivations is marked in green, as shown on the image below.
+
+// optimized_minimization.png
 
 # Metrics module
 
-...
+After determining the feasible test suite and two minimized test case subsets (by using the basic and optimized minimization algorithms), the user can use the metrics module to access information about the Effect Coverage (EC) and Test Effect Coverage (TEC) software quality metrics values.
+
+$EC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1~in~t}{n_{effects}} \cdot 100\%$
+
+$TEC = \frac{\sum\limits_{i = 0}^{n_{effects}} E[i] == 1~in~t}{n_{tests}}$
