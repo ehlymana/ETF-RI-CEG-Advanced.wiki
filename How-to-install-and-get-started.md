@@ -36,6 +36,8 @@ This time, WineHQ will prompt you to install .NET. Choose **Yes**, as shown on t
 
 After the download of the .NET Desktop Runtime 5.0 is complete, execute the installer by opening it with Wine (in the same way as previously explained) and follow the instructions. When the installation is successful, try to execute the **CauseEffectGraph.exe** executable again with Wine. This time, it will be successful and ETF-RI-CEG-Advanced will be started.
 
+`The installation was successfully tested on Ubuntu 22.04.3.`
+
 ## Installation on MAC operating systems
 
 ...
