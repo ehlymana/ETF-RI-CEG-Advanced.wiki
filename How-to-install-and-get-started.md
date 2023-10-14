@@ -8,7 +8,7 @@ The only prerequisite for being able to successfully run the tool on MS Windows 
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/netruntime.png?raw=true)
 
-After installing the .NET Desktop Runtime 5.0, copy the contents of the appropriate subdirectory of the **bin** directory of this repository (**x86** for 32-bit OS, **x64** for 64-bit OS) to the desired location on your system. Afterwards, run the **CauseEffectGraph.exe** file, as shown on the image below. This will start the execution of ETF-RI-CEG-Advanced on your system, and the *Cause-effect graph specification module* UI will be shown on the screen.
+After installing the .NET Desktop Runtime 5.0, copy the contents of [the appropriate subdirectory](https://github.com/ehlymana/ETF-RI-CEG-Advanced/tree/main/bin) of the **bin** directory of this repository (**x86** for 32-bit OS, **x64** for 64-bit OS) to the desired location on your system. Afterwards, run the **CauseEffectGraph.exe** file, as shown on the image below. This will start the execution of ETF-RI-CEG-Advanced on your system, and the *Cause-effect graph specification module* UI will be shown on the screen.
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/exefile.png?raw=true)
 
