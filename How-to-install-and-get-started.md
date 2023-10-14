@@ -4,7 +4,7 @@
 
 ## Installation on Microsoft Windows operating systems
 
-The only prerequisite for being able to successfully run the tool on MS Windows is the installation of **.NET Desktop Runtime 5.0**. It can be installed from [the official Microsoft webpage](https://dotnet.microsoft.com/en-us/download/dotnet/5.0), as marked on the image below. Make sure to select the appropriate operating system version (**x86** for 32-bit OS, **x64** for 64-bit OS).
+The only prerequisite for being able to successfully run the tool on MS Windows is the installation of **.NET Desktop Runtime 5.0**. It can be installed from [the official Microsoft webpage](https://dotnet.microsoft.com/en-us/download/dotnet/5.0), as marked on the image below. Make sure to select the appropriate operating system version (**x86** for 32-bit OS, **x64** for 64-bit OS) and follow the instructions after downloading the appropriate installer.
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/netruntime.png?raw=true)
 
@@ -16,7 +16,25 @@ After installing the .NET Desktop Runtime 5.0, copy the contents of [the appropr
 
 ## Installation on Linux operating systems
 
+In order to be able to execute Windows Forms applications on Linux, **WineHQ** needs to be installed. Follow the instructions [on this link](https://wiki.winehq.org/Download) for your Linux distribution to get WineHQ installed on your system. It includes commands which need to be executed in the Linux terminal.
 
+After finishing the installation process, copy the contents of [the x64 subdirectory](https://github.com/ehlymana/ETF-RI-CEG-Advanced/tree/main/bin/x64) to the desired location on your system. Right-click the **CauseEffectGraph.exe** file, and choose the **Open with other application** option. This will result in the opening of a new screen which will prompt you to choose the desired application to open the EXE file. Choose the **Wine Windows Program Loader** option, as shown on the image below.
+
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/wine_loader.png?raw=true)
+
+The previous steps open the WineHQ application, which attempts to execute the desired EXE application. However, first the required components need to be installed. WineHQ will prompt you to install the **Wine Mono Installer** (as shown below), choose the **Install** option to begin the installation process.
+
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/wine_mono.png?raw=true)
+
+After Mono is installed, ETF-RI-CEG-Advanced still cannot be executed, so no new screens will open. Go back to the directory where the **bin/x64** folder was downloaded, and right-click the **CauseEffectGraph.exe** file again. Now choose the **Open with Wine Windows Program Loader** option, as shown on the image below.
+
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/wine_exe.png?raw=true)
+
+This time, WineHQ will prompt you to install .NET. Choose **Yes**, as shown on the image below. Afterwards, your web browser will open up and the download of the **.NET Desktop Runtime 5.0** will begin. If the web browser does not open automatically, download the .NET Desktop Runtime 5.0 manually as explained in the  [Installation on Microsoft Windows operating systems subsection](https://github.com/ehlymana/ETF-RI-CEG-Advanced/wiki/How-to-install-and-get-started#installation-on-microsoft-windows-operating-systems) of these instructions.
+
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/wine_net.png?raw=true)
+
+After the download of the .NET Desktop Runtime 5.0 is complete, execute the installer by opening it with Wine (in the same way as previously explained) and follow the instructions. When the installation is successful, try to execute the **CauseEffectGraph.exe** executable again with Wine. This time, it will be successful and ETF-RI-CEG-Advanced will be started.
 
 ## Installation on MAC operating systems
 
