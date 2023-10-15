@@ -38,9 +38,11 @@ After the download of the .NET Desktop Runtime 5.0 is complete, execute the inst
 
 `The installation was successfully tested on Ubuntu 22.04.3.`
 
-## Installation on MAC operating systems
+## Installation on MacOS operating systems
 
-...
+The first step is the installation of Homebrew from [the following link](https://brew.sh). After the installation is complete, the user can use the **brew** terminal commands to install WineHQ.
+
+The installation of WineHQ is done in order to be able to execute Windows Forms applications on MacOS. Instructions provided at [the following link](https://wiki.winehq.org/MacOS) need to be followed by using the terminal.
 
 # Getting started
 
