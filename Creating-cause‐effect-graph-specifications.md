@@ -16,7 +16,7 @@ To draw a new node on the UI panel, you need to drag-and-drop the desired node t
 
 To add a new logical relation, you need to click on the desired logical relation type and then start selecting the nodes which are part of the relation. Every logical relation has only one effect node, and it should always be selected the last. Causes and intermediates can act as relation causes. Intermediates and effects can act as relation effects.
 
-An example of adding multiple logical relations (unary and n-ary) are shown below. This example also includes demonstration of deleting a logical relation, which can be done at any moment.
+An example of adding multiple logical relations (unary and n-ary) are shown below. This example also includes demonstration of deleting a logical relation, which can be done at any moment. The example and can be accessed by using [Example 3](https://github.com/ehlymana/ETF-RI-CEG-Advanced/tree/main/examples/example3.txt).
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/relations.gif?raw=true)
 
@@ -24,7 +24,7 @@ If the user makes a mistake and selects the wrong type of nodes, they can drop t
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/relations_mistake.gif?raw=true)
 
-Adding a new dependency constraint is done in the same way as adding logical relations. The only difference is the order of the nodes to which dependency constraints can be applied, as some constraints include only cause nodes, whereas other constraints include only effect nodes. Constraints cannot be applied on intermediates, because a single intermediate node can act as both cause and effect in different logical relations, which would defeat the purpose of using the given constraint (which cannot be applied on both types of nodes). An example of adding multiple constraints for cause and effect nodes are shown below, including the feature of deleting constraints and changing their visibility on the panel.
+Adding a new dependency constraint is done in the same way as adding logical relations. The only difference is the order of the nodes to which dependency constraints can be applied, as some constraints include only cause nodes, whereas other constraints include only effect nodes. Constraints cannot be applied on intermediates, because a single intermediate node can act as both cause and effect in different logical relations, which would defeat the purpose of using the given constraint (which cannot be applied on both types of nodes). An example of adding multiple constraints for cause and effect nodes are shown below, including the feature of deleting constraints and changing their visibility on the panel. The following example can be accessed by using [Example 4](https://github.com/ehlymana/ETF-RI-CEG-Advanced/tree/main/examples/example4.txt).
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/constraints.gif?raw=true)
 
@@ -34,7 +34,7 @@ After a cause-graph specification is successfully created, it can be exported to
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/export.gif?raw=true)
 
-An example TXT file containing the previously exported CEG specification is shown below.
+An example TXT file containing the previously exported CEG specification is shown below and can be accessed by using [Example 5](https://github.com/ehlymana/ETF-RI-CEG-Advanced/tree/main/examples/example5.txt).
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/ceg_txt.png?raw=true)
 
@@ -53,7 +53,7 @@ In the example below, the user defined two logical relations incorrectly:
 1. NOT({C1, I1}, E2) - using two cause nodes for a unary logical relation
 2. OR({I1}, E1) - using a single cause node for an n-ary logical relation (where n >= 2)
 
-These logical relations were marked as infeasible by the feasibility analysis module (the red color is used to improve visibility of such relations).
+These logical relations were marked as infeasible by the feasibility analysis module (the red color is used to improve visibility of such relations). This example and can be accessed by using [Example 6](https://github.com/ehlymana/ETF-RI-CEG-Advanced/tree/main/examples/example6.txt).
 
 After fixing the logical relations by using the appropriate number of nodes as causes, the feasibility module was accessed again, marking all relations as feasible.
 
