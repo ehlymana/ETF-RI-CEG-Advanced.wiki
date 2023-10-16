@@ -4,7 +4,7 @@ The test derivation module is the most complex part of the software tool. It con
 
 ## Forward-propagation algorithm
 
-In order to demonstrate the usage of the forward-propagation approach, its usage will be described with a simple example defined in the image below. 
+In order to demonstrate the usage of the forward-propagation approach, its usage will be described with a simple example defined in the image below. This example can be accessed by using [Example 7](https://github.com/ehlymana/ETF-RI-CEG-Advanced/tree/main/examples/example7.txt).
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/test_derivation_ceg.png?raw=true)
 
@@ -571,7 +571,7 @@ In order to show test cases which contain no active effects, the user needs to s
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/tests_no_active_effects.png?raw=true)
 
-Optionally, the **Export test cases** feature can be used by checking the check-box below the button for creating the test case table, which will allow the user to choose the desired folder for saving the test case suite in the *testCases.txt* file. An example TXT file containing the previously described test suite is shown below.
+Optionally, the **Export test cases** feature can be used by checking the check-box below the button for creating the test case table, which will allow the user to choose the desired folder for saving the test case suite in the *testCases.txt* file. An example TXT file containing the previously described test suite is shown below and can be accessed by using [Test Cases](https://github.com/ehlymana/ETF-RI-CEG-Advanced/tree/main/examples/testCases.txt).
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/test_cases.png?raw=true)
 
