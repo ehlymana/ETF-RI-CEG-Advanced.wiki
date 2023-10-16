@@ -1,6 +1,6 @@
 # Prerequisites
 
-**ETF-RI-CEG-Advanced** is a desktop software tool, which means that it is meant to be executed on personal computers (PCs) and not on mobile phones or tablets. The native operating system for executing the tool is **Microsoft Windows**, because the tool was created by using the **.NET Framework** and the **Windows Forms** application template. Therefore, if you want to execute the tool on other operating systems, you will need to install add-ons which enable the execution of applications with the .EXE extension on the desired operating system.
+**ETF-RI-CEG-Advanced** is a desktop software tool, which means that it is meant to be executed on personal computers (PCs) and not on mobile phones or tablets. The native operating system for executing the tool is **Microsoft Windows**, because the tool was created by using the **.NET 5 Framework** and the **Windows Forms** application template. Therefore, if you want to execute the tool on other operating systems, you will need to install add-ons which enable the execution of applications with the .EXE extension on the desired operating system.
 
 ## Installation on Microsoft Windows operating systems
 
@@ -43,6 +43,32 @@ After the download of the .NET Desktop Runtime 5.0 is complete, execute the inst
 The first step is the installation of Homebrew from [the following link](https://brew.sh). After the installation is complete, the user can use the **brew** terminal commands to install WineHQ.
 
 The installation of WineHQ is done in order to be able to execute Windows Forms applications on MacOS. Instructions provided at [the following link](https://wiki.winehq.org/MacOS) need to be followed by using the terminal.
+
+When WineHQ is successfully installed, run the following command in your terminal to be able to install applications from unverified sources (because ETF-RI-CEG-Advanced is not available in the Apple App Store):
+
+`sudo sptcl --master-disable`
+
+Afterwards, copy the contents of [the x64 subdirectory](https://github.com/ehlymana/ETF-RI-CEG-Advanced/tree/main/bin/x64) to the desired location on your system.
+
+Now you can choose whether to execute ETF-RI-CEG-Advanced by using the terminal or the default filesystem of MacOS.
+
+If you decide to run it by using the terminal, run the following command (where [location of the x64 executable] is the location where you downloaded the x64 subdirectory, e.g. ~/Downloads):
+
+`wine64 [location of the x64 executable]/CauseEffectGraph.exe`
+
+If you decide to run it by using the default filesystem of MacOS, go to the location of the downloaded executable and double-click on it, as shown on the image below.
+
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/winemac_folder.png?raw=true)
+
+Because MacOS does not contain the installation of the .NET 5 Desktop Runtime, you will be prompted to install it (if you double-clicked the executable, as shown on the image below):
+
+![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/winemac_net.png?raw=true)
+
+Alternatively, you may download the .NET Desktop Runtime 5.0 manually as explained in the  [Installation on Microsoft Windows operating systems subsection](https://github.com/ehlymana/ETF-RI-CEG-Advanced/wiki/How-to-install-and-get-started#installation-on-microsoft-windows-operating-systems) of these instructions.
+
+Now run the installation of the .NET Desktop Runtime 5.0 (either by double-clicking the downloaded file or through the console, as explained above). After the installation is complete, ETF-RI-CEG-Advanced will be started.
+
+`The installation was successfully tested on MacOS 10.13 High Sierra.`
 
 # Getting started
 
