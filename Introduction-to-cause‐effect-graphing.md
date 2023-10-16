@@ -206,7 +206,7 @@ The relationship between C1, C2 and E1 in this case can be captured by using the
 </tbody>
 </table>
 
-The final cause-effect graph specification for the defined system requirements is shown in the image below.
+The final cause-effect graph specification for the defined system requirements is shown in the image below and can be accessed by using [Example 1](https://github.com/ehlymana/ETF-RI-CEG-Advanced/tree/main/examples/example1.txt).
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/CEG_logical_relations.png?raw=true)
 
@@ -440,6 +440,6 @@ The resulting feasibility of test cases is shown in the table below.
 </tbody>
 </table>
 
-The cause-effect graph specification containing the previously defined dependency constraints is shown in the image below.
+The cause-effect graph specification containing the previously defined dependency constraints is shown in the image below and can be accessed by using [Example 2](https://github.com/ehlymana/ETF-RI-CEG-Advanced/tree/main/examples/example2.txt).
 
 ![](https://github.com/ehlymana/ETF-RI-CEG-Advanced/blob/main/GitHub%20images/CEG_dependency_constraints.png?raw=true)
